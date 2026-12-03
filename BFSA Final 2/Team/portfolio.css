@@ -1,0 +1,40 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { min-height: 100%; }
+body { background: #eeeeee; color: #000; font-family: Arial, sans-serif; }
+.portfolio-page { position: relative; width: 768px; height: 1024px; margin: 24px auto; padding: 30px 40px; background: #eeeeee; overflow: hidden; }
+.portfolio-page h1 { position: absolute; left: 40px; top: 27px; z-index: 2; font-family: "Bodoni Moda", Georgia, serif; font-size: 42px; line-height: 1.25; font-weight: 800; letter-spacing: -1.4px; white-space: nowrap; }
+.divider { position: absolute; left: 56px; top: 88px; width: 467px; height: 4px; background: #000; }
+.portfolio-page h2 { position: absolute; left: 54px; top: 99px; z-index: 2; font-family: "Allura", "Brush Script MT", cursive; font-size: 43px; line-height: 1.25; font-weight: 400; white-space: nowrap; }
+.gallery { position: absolute; inset: 0; }
+.photo { position: absolute; display: block; object-fit: cover; }
+/* Juan — page 1 */
+.juan-gallery .photo-1 { left: 40px; top: 179px; width: 282px; height: 300px; }
+.juan-gallery .photo-2 { left: 398px; top: 155px; width: 348px; height: 248px; }
+.juan-gallery .photo-3 { left: 40px; top: 496px; width: 360px; height: 383px; }
+.juan-gallery .photo-4 { left: 438px; top: 419px; width: 314px; height: 501px; }
+/* Paulina — page 2 */
+.paulina-gallery .photo-1 { left: 40px; top: 180px; width: 327px; height: 290px; }
+.paulina-gallery .photo-2 { left: 427px; top: 100px; width: 312px; height: 414px; }
+.paulina-gallery .photo-3 { left: 40px; top: 546px; width: 327px; height: 347px; }
+.paulina-gallery .photo-4 { left: 388px; top: 565px; width: 375px; height: 399px; }
+/* Isak — page 3 */
+.isak-gallery .photo-1 { left: 40px; top: 206px; width: 345px; height: 330px; }
+.isak-gallery .photo-2 { left: 421px; top: 100px; width: 338px; height: 330px; }
+.isak-gallery .photo-3 { left: 26px; top: 614px; width: 368px; height: 387px; }
+.isak-gallery .photo-4 { left: 412px; top: 486px; width: 347px; height: 375px; }
+/* Aiden — page 4 */
+.aiden-gallery .photo-1 { left: 27px; top: 155px; width: 336px; height: 327px; }
+.aiden-gallery .photo-2 { left: 487px; top: 100px; width: 263px; height: 280px; }
+.aiden-gallery .photo-3 { left: 384px; top: 398px; width: 365px; height: 255px; }
+.aiden-gallery .photo-4 { left: 100px; top: 664px; width: 568px; height: 270px; }
+/* Samuel — page 5 */
+.samuel-gallery .photo-1 { left: 24px; top: 172px; width: 327px; height: 300px; }
+.samuel-gallery .photo-2 { left: 367px; top: 367px; width: 386px; height: 291px; }
+.samuel-gallery .photo-3 { left: 153px; top: 677px; width: 452px; height: 291px; }
+@media (max-width: 768px) {
+  .portfolio-page { margin: 0; width: 100%; height: auto; min-height: 100vh; aspect-ratio: 3 / 4; transform-origin: top left; }
+  .portfolio-page h1 { font-size: clamp(22px, 5.5vw, 42px); }
+  .portfolio-page h2 { font-size: clamp(24px, 5.6vw, 43px); }
+  .photo { object-fit: cover; }
+}
+@media print { body { background: #eeeeee; } .portfolio-page { margin: 0; page-break-after: always; } }

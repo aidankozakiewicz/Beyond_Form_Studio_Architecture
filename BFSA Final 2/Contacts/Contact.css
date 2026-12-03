@@ -1,0 +1,148 @@
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif, sans-serif;
+    color: black;
+    background-color: lightgrey;
+    margin: 0;
+}
+
+main {
+    padding: 30px;
+}
+
+/* Newsletter - Left side */
+
+.newsletter {
+    width: 75%;
+    padding: 20px;
+    margin: 20px;
+}
+
+.newsletter h2 {
+    font-family: cursive;
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+
+label {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 25px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Input boxes */
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid white;
+    border-radius: 10px;
+    background-color: white;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    display: block;
+}
+
+/* Contact Us - Right side */
+
+.contact {
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+}
+
+.contact h1 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 70px;
+    font-weight: bold;
+    text-decoration: underline;
+    margin-bottom: 50px;
+}
+
+/* Contact information alignment */
+
+.information {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.information div {
+    width: 80%;
+}
+
+.information p {
+    font-size: 22px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Phone and location icons */
+
+.icon {
+    width: 80px;
+    height: 100px;
+    margin: 10px;
+    background-color: white;
+    object-fit: contain;
+}
+
+/* Submit and Find Us buttons */
+
+.btn-dark {
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    width: 220px;
+    max-width: 100%;
+    padding: 12px;
+    margin: 10px;
+    border: 1px solid black;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* Submit button alignment */
+
+#submit-button {
+    display: block;
+    margin: auto;
+}
+
+/* JavaScript result */
+
+#submit-result {
+    text-align: center;
+    font-size: 16px;
+    margin: 10px;
+}
+
+/* Architectural drawing */
+
+.drawing {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Footer */
+
+#page-footer {
+    background-color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    text-align: center;
+    padding: 20px;
+}
+
+#page-footer p {
+    margin: 0;
+}

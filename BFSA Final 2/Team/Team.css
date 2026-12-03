@@ -1,0 +1,716 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f1f1f1;
+    color: #000;
+    font-family: "Playfair Display", serif;
+}
+
+.team-section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 10px 30px 20px;
+
+    background-color: #f1f1f1;
+
+    /* Light architectural grid */
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.8) 2px,
+            transparent 2px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.8) 2px,
+            transparent 2px
+        );
+
+    background-size: 150px 75px;
+    background-position: center;
+}
+
+.team-title {
+    text-align: center;
+    font-family: "Bodoni Moda", serif;
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.title-divider {
+    width: 270px;
+    height: 6px;
+
+    border-top: 3px solid #000;
+    border-bottom: 2px solid #000;
+
+    margin: 0 auto 20px;
+}
+.team-container {
+    width: 100%;
+    max-width: 710px;
+    margin: 0 auto;
+}
+
+.team-member {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+
+    margin-bottom: 17px;
+}
+
+.team-photo {
+    width: 145px;
+    height: 151px;
+
+    object-fit: cover;
+    flex-shrink: 0;
+
+    filter: grayscale(100%);
+}
+
+.member-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.member-info h2 {
+    font-family: "Great Vibes", cursive;
+    font-size: 35px;
+    font-weight: 400;
+    line-height: 1.2;
+
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+
+    margin: -2px 0 2px;
+}
+
+.member-info p {
+    font-family: "Playfair Display", serif;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+
+.portfolio-link {
+    display: block;
+    width: fit-content;
+
+    margin: 2px auto 0;
+
+    font-family: "Great Vibes", cursive;
+    font-size: 22px;
+
+    color: #111;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+
+    transition: color 0.2s ease;
+}
+
+.portfolio-link:hover {
+    color: #777;
+}
+
+
+.bottom-divider {
+    width: 65%;
+    max-width: 490px;
+
+    border-bottom: 3px solid #000;
+
+    margin: 26px auto 0;
+}
+
+
+.profile-content {
+    width: 100%;
+    max-width: 700px;
+
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.profile-content h2 {
+    font-family: "Great Vibes", cursive;
+    font-size: 36px;
+    font-weight: 400;
+
+    margin-bottom: 12px;
+}
+
+.profile-content p {
+    font-size: 14px;
+    line-height: 1.7;
+
+    margin-bottom: 18px;
+}
+
+.profile-projects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    margin: 20px 0;
+}
+
+.profile-projects img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+
+    object-fit: cover;
+}
+
+@media (max-width: 600px) {
+
+    .team-section {
+        padding: 15px 16px 25px;
+    }
+
+    .team-title {
+        font-size: 36px;
+    }
+
+    .title-divider {
+        width: 220px;
+    }
+
+    .team-member {
+        gap: 10px;
+        margin-bottom: 25px;
+    }
+
+    .team-photo {
+        width: 100px;
+        height: 115px;
+    }
+
+    .member-info h2 {
+        font-size: 25px;
+    }
+
+    .member-info p {
+        font-size: 10px;
+    }
+
+    .portfolio-link {
+        font-size: 19px;
+    }
+
+    .bottom-divider {
+        width: 80%;
+    }
+
+    .profile-content {
+        padding: 16px;
+    }
+
+    .profile-content h2 {
+        font-size: 30px;
+    }
+
+    .profile-projects img {
+        max-width: 100%;
+    }
+}
+.team-photo {
+    filter: none;
+}
+
+
+/* INDIVIDUAL TEAM PROFILE PAGES */
+.profile-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 22px 30px 50px;
+    background-color: #f1f1f1;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.8) 2px, transparent 2px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.8) 2px, transparent 2px);
+    background-size: 150px 75px;
+    background-position: center;
+}
+
+.profile-header {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 14px;
+    border-bottom: 2px solid #000;
+}
+
+.profile-brand {
+    color: #000;
+    font-family: "Bodoni Moda", serif;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.profile-back {
+    color: #111;
+    font-family: "Playfair Display", serif;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: color 0.2s ease;
+}
+
+.profile-back:hover {
+    color: #777;
+}
+
+.profile-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 900px;
+    margin: 38px auto 0;
+    padding: 20px 10px;
+}
+
+.profile-kicker {
+    font-family: "Playfair Display", serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.profile-content h1 {
+    font-family: "Bodoni Moda", serif;
+    font-size: clamp(34px, 6vw, 58px);
+    line-height: 1.1;
+    margin-bottom: 8px;
+}
+
+.profile-role {
+    font-family: "Great Vibes", cursive;
+    font-size: 30px;
+    margin-bottom: 24px;
+}
+
+.profile-bio {
+    max-width: 720px;
+    font-family: "Playfair Display", serif;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 45px;
+}
+
+.profile-work-heading {
+    font-family: "Bodoni Moda", serif;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.profile-work-placeholder {
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    border: 1px solid rgba(0, 0, 0, 0.55);
+    background: rgba(255, 255, 255, 0.48);
+}
+
+.profile-work-placeholder h3 {
+    font-family: "Bodoni Moda", serif;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.profile-work-placeholder p {
+    max-width: 480px;
+    font-family: "Playfair Display", serif;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.profile-footer {
+    width: 100%;
+    max-width: 900px;
+    margin: 45px auto 0;
+    padding-top: 15px;
+    border-top: 2px solid #000;
+    font-family: "Playfair Display", serif;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 600px) {
+    .profile-page { padding: 16px 16px 35px; }
+    .profile-header { align-items: flex-start; flex-direction: column; gap: 10px; }
+    .profile-content { margin-top: 25px; padding: 12px 4px; }
+    .profile-role { font-size: 26px; }
+    .profile-bio { font-size: 12px; margin-bottom: 32px; }
+    .profile-work-heading { font-size: 23px; }
+    .profile-work-placeholder { min-height: 160px; }
+}
+
+
+/* Bootstrap additions for the responsive team layout */
+.team-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.team-card {
+    transition: transform 0.2s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-3px);
+}
+
+.team-member {
+    height: 100%;
+    padding: 14px;
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+#teamSearch {
+    border: 1px solid #777;
+    border-radius: 0;
+    background: rgba(255, 255, 255, 0.85);
+}
+
+.profile-content {
+    border-radius: 0;
+}
+
+.back-to-top {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 1000;
+    display: none;
+    border-radius: 0;
+    background: #111;
+    color: #fff;
+    padding: 10px 15px;
+    border: 1px solid #111;
+}
+
+.back-to-top:hover {
+    background: #555;
+    color: #fff;
+}
+
+
+/* Illustrative architecture photographs */
+.team-photo {
+    object-fit: cover;
+}
+
+.architecture-reference {
+    margin-top: 15px;
+}
+
+.architecture-reference img {
+    display: block;
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+}
+
+.photo-note {
+    margin-top: 8px;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #555;
+    font-style: italic;
+}
+
+
+/* PORTFOLIO PAGE LAYOUT — based on Past & Current Projects.pdf */
+.portfolio-page {
+    width: 100%;
+    max-width: 1120px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 30px 34px 42px;
+    background: #f1f1f1;
+}
+
+.portfolio-heading {
+    margin: 0 10px 28px;
+}
+
+.portfolio-heading h1 {
+    margin: 0 0 8px;
+    font-family: "Bodoni Moda", "Times New Roman", serif;
+    font-size: clamp(38px, 6vw, 58px);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -1.5px;
+}
+
+.portfolio-rule {
+    width: 100%;
+    height: 5px;
+    margin: 0 0 8px;
+    border-top: 3px solid #000;
+}
+
+.portfolio-subtitle {
+    margin: 0;
+    font-family: "Allura", "Great Vibes", cursive;
+    font-size: clamp(34px, 5vw, 48px);
+    line-height: 1.15;
+    font-weight: 400;
+}
+
+.portfolio-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 42px;
+    margin: 24px 0 0;
+}
+
+.portfolio-image {
+    min-width: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.portfolio-image img,
+.portfolio-image .placeholder-inner {
+    display: block;
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    background: #fff;
+}
+
+.portfolio-image figcaption {
+    margin-top: 8px;
+    font-family: "Playfair Display", serif;
+    font-size: 12px;
+    text-align: center;
+}
+
+.image-placeholder .placeholder-inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #d4d4d4;
+    color: #777;
+    font-family: "Playfair Display", serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    background: #e8e8e8;
+}
+
+.portfolio-footer {
+    margin-top: 38px;
+    padding-top: 12px;
+    border-top: 2px solid #000;
+    text-align: center;
+    font-family: "Playfair Display", serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.portfolio-footer a {
+    color: #000;
+    text-decoration: none;
+}
+
+.portfolio-footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+    .portfolio-page {
+        padding: 22px 18px 30px;
+    }
+    .portfolio-heading {
+        margin: 0 0 22px;
+    }
+    .portfolio-gallery {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+    .portfolio-image img,
+    .portfolio-image .placeholder-inner {
+        height: auto;
+        min-height: 240px;
+        max-height: 420px;
+        object-fit: contain;
+    }
+}
+
+.image-disclaimer {
+    display: block;
+    margin-top: 3px;
+    color: #666;
+    font-size: 10px;
+    font-style: italic;
+}
+
+
+/* OUR TEAM PAGE — layout matched to the supplied Canva presentation */
+.team-section {
+    width: 100%;
+    max-width: 800px;
+    min-height: 1000px;
+    margin: 0 auto;
+    padding: 20px 29px 35px;
+    overflow: hidden;
+    background-color: #f1f1f1;
+    background-image:
+        linear-gradient(rgba(255,255,255,.72) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.72) 1px, transparent 1px);
+    background-size: 150px 75px;
+    background-position: center top;
+}
+
+.team-title {
+    margin: 0;
+    text-align: center;
+    font-family: "Bodoni Moda", serif;
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.18;
+}
+
+.title-divider {
+    width: 268px;
+    height: 6px;
+    margin: 7px auto 20px;
+    border-top: 3px solid #000;
+    border-bottom: 2px solid #000;
+}
+
+.team-container {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+.team-member {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    width: 100%;
+    min-height: 147px;
+    margin: 0 0 18px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+.team-photo {
+    display: block;
+    width: 142px;
+    height: 147px;
+    flex: 0 0 142px;
+    object-fit: cover;
+    filter: none;
+}
+
+.member-info {
+    flex: 1;
+    min-width: 0;
+    padding: 0;
+}
+
+.member-info h2 {
+    margin: -5px 0 -1px;
+    font-family: "Great Vibes", cursive;
+    font-size: 37px;
+    font-weight: 400;
+    line-height: 1.12;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.member-info p {
+    margin: 0;
+    font-family: "Bodoni Moda", serif;
+    font-size: 11px;
+    font-weight: 800;
+    line-height: 1.28;
+}
+
+.portfolio-link {
+    display: block;
+    width: fit-content;
+    margin: 1px auto 0;
+    color: #111;
+    font-family: "Great Vibes", cursive;
+    font-size: 22px;
+    line-height: 1.1;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.portfolio-link:hover {
+    color: #555;
+}
+
+.bottom-divider {
+    width: 65%;
+    max-width: 486px;
+    margin: 31px auto 0;
+    border-bottom: 3px solid #000;
+}
+
+/* Keep the same horizontal image-and-text composition on smaller screens. */
+@media (max-width: 650px) {
+    .team-section {
+        min-height: 100vh;
+        padding: 18px 18px 28px;
+    }
+
+    .team-title { font-size: 36px; }
+    .title-divider { width: 230px; }
+
+    .team-member {
+        gap: 8px;
+        min-height: 120px;
+        margin-bottom: 20px;
+    }
+
+    .team-photo {
+        width: 27%;
+        height: 120px;
+        flex-basis: 27%;
+    }
+
+    .member-info h2 {
+        margin-top: -2px;
+        font-size: clamp(19px, 4.6vw, 30px);
+        white-space: normal;
+    }
+
+    .member-info p {
+        font-size: clamp(8px, 1.8vw, 10px);
+    }
+
+    .portfolio-link { font-size: 19px; }
+}
